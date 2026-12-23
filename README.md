@@ -45,11 +45,10 @@ Project Type:
 Hackathon Project
 
 Team Members:
+
 Karibothu Jaswanthi
 Kanamarla Sailaja
 Kondeboina Navaneetha Durga
 Kampati Reshma
 
-- [Member 1]
-- [Member 2]
-- [Member 3]
+
